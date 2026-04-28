@@ -2,6 +2,16 @@
 
 > End-to-end demonstration of **Linear Regression** following the **CRISP-DM** workflow, built with **scikit-learn** and **Streamlit**.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ghzmpkr4z99woehbappvzvw.streamlit.app/)
+
+---
+
+## 🌐 Live Demo
+
+> 👉 **[https://ghzmpkr4z99woehbappvzvw.streamlit.app/](https://ghzmpkr4z99woehbappvzvw.streamlit.app/)**
+
+直接點擊上方連結即可在瀏覽器體驗完整 CRISP-DM 線性回歸互動 Demo，無需安裝任何環境。
+
 ---
 
 ## 📸 Screenshot
