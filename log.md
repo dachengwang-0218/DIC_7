@@ -99,18 +99,77 @@ pip install streamlit scikit-learn matplotlib joblib pandas numpy
 
 ---
 
-## 專案檔案結構
+## 回合 4 — 推上 GitHub
+
+### 使用者需求
+
+> 幫我推上 github：https://github.com/dachengwang-0218/DIC_7.git
+
+### AI 回應與行動
+
+1. 確認 `/dic7/` 尚未初始化 git repo → `git init`
+2. 設定 remote：`git remote add origin https://github.com/dachengwang-0218/DIC_7.git`
+3. `git add . && git commit -m "feat: add CRISP-DM linear regression Streamlit app"`
+4. 首次 push 失敗（HTTPS 需身份驗證）
+5. 確認使用者已有 SSH key（`ssh-ed25519 ... wangzi919@github`）
+6. 改用 SSH remote：`git remote set-url origin git@github.com:dachengwang-0218/DIC_7.git`
+7. `git push -u origin main` → **推送成功** ✅
+
+**已上傳檔案：** `app.py`、`requirements.txt`、`log.md`
+
+---
+
+## 回合 5 — 加入截圖到 README.md
+
+### 使用者需求
+
+> 幫我把這張圖片放到 readme.md 上面（上傳 App 截圖）
+
+### AI 回應與行動
+
+1. 啟動 Streamlit app（port 8505）
+2. 使用 browser_subagent 截取 App 畫面 → 儲存為 `screenshots/demo.png`（241 KB）
+3. 建立 `README.md`，內容包含：
+   - 截圖嵌入：`![screenshot](screenshots/demo.png)`
+   - CRISP-DM 六階段說明表格
+   - 本地啟動指令
+   - Streamlit Cloud 部署步驟
+   - 專案結構說明
+   - Tech Stack 清單
+4. `git add README.md screenshots/demo.png && git commit -m "docs: add README with screenshot" && git push` → **推送成功** ✅
+
+---
+
+## 回合 6 — 更新 log.md
+
+### 使用者需求
+
+> 要更新 log.md
+
+### AI 回應
+
+補充回合 4、5、6 紀錄，更新專案檔案結構。
+
+---
+
+## 專案檔案結構（最終）
 
 ```
 dic7/
-├── app.py            # Streamlit 主應用（單一檔案）
-├── requirements.txt  # 部署依賴清單
-└── log.md            # 本對話紀錄
+├── app.py              # Streamlit 主應用（CRISP-DM 六階段）
+├── requirements.txt    # 部署依賴清單
+├── README.md           # 專案說明 + 截圖
+├── screenshots/
+│   └── demo.png        # App 執行截圖
+└── log.md              # 本對話紀錄
 ```
+
+## GitHub Repository
+
+🔗 https://github.com/dachengwang-0218/DIC_7
 
 ## 部署至 streamlit.app
 
-1. 將 `dic7/` 資料夾推送至 GitHub
-2. 前往 [share.streamlit.io](https://share.streamlit.io)
-3. 連結 GitHub repo，指定 `app.py` 為主程式
-4. 點擊 Deploy — `requirements.txt` 會自動安裝所有依賴
+1. 前往 [share.streamlit.io](https://share.streamlit.io)
+2. 連結 GitHub repo `dachengwang-0218/DIC_7`，指定 `app.py` 為主程式
+3. 點擊 Deploy — `requirements.txt` 會自動安裝所有依賴
